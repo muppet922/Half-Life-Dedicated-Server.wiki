@@ -1,4 +1,4 @@
-# 
+# First step - system preparation
 ![](https://i.imgur.com/V916wvK.png)
 
 **This is the first step that you need to do if you are running debian x64 on your virtual server:**
