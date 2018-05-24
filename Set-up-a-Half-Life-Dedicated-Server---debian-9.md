@@ -9,7 +9,7 @@
 
 `root@debian:~# apt-get update & apt-get upgrade -y`
 
-`root@debian:~# apt-get install lib32gcc1 libstdc++6 libstdc++6:i386`
+`root@debian:~# apt-get install lib32gcc1 libstdc++6 libstdc++6:i386 lib32gcc1`
 
 ***
 
@@ -19,7 +19,7 @@
 
 `root@debian:~# apt-get update & apt-get upgrade -y`
 
-`root@debian:~# apt-get install libstdc++6`
+`root@debian:~# apt-get install libstdc++6 lib32gcc1`
 
 ***
 
