@@ -42,6 +42,6 @@
 
 `root@debian:~#cd Half-Life-Dedicated-Server-master`
 
-`root@debian:~#chmod 777 ./hlds_run`
+`root@debian:~#chmod 777 hlds_run`
 
-`root@debian:~#chmod 755 ./hlds_linux`
+`root@debian:~#chmod 755 hlds_linux`
