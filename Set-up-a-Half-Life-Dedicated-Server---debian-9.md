@@ -46,4 +46,6 @@
 
 `root@debian:~# chmod 755 hlds_linux`
 
+***
+
 ### General steps - starting the dedicated server
