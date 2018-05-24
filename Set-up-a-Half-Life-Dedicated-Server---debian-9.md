@@ -23,3 +23,5 @@
 
 ***
 
+## General steps - serverfiles settings, start parameters.
+
