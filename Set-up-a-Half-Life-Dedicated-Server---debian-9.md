@@ -49,3 +49,11 @@
 ***
 
 ### General steps - starting the dedicated server
+800-900 FPS START-UP PARAMETER. (2,2-2,5GHZ RECOMMENDED)
+`taskset -c 1 ./hlds_run -game cstrike +ip change.this.with.your.ip +port 27015 -pingboost 2 +sys_ticrate 1000 +maxplayers 32 +map de_dust2`
+
+1000-1100 FPS START-UP PARAMETER. (3,0-3,5GHZ RECOMMENDED)
+`taskset -c 1 ./hlds_run -game cstrike +ip ip-ul tău +port 27015 -pingboost 3 +sys_ticrate 1100 +maxplayers 32 +map de_dust2`
+
+* If your virtual server have just one core then change taskset -c 1 with taskset -c 0 
+* First start-up parameter is recommended.
