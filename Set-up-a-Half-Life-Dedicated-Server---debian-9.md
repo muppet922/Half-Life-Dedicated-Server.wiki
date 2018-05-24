@@ -25,5 +25,7 @@
 
 ## General steps - serverfiles settings, start parameters.
 `root@debian:~# adduser server1` (enter a password for the new user)
+
 `root@debian:~# cd /home/server1`
-root@debian:~# mkdir serverfiles`
+
+`root@debian:~# mkdir serverfiles`
