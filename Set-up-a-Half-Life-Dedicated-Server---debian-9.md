@@ -23,7 +23,7 @@
 
 ***
 
-## General steps - serverfiles settings, start parameters.
+## General steps - files settings
 `root@debian:~# adduser server1` (enter a password for the new user)
 
 `root@debian:~# cd /home/server1`
@@ -45,3 +45,5 @@
 `root@debian:~# chmod 777 hlds_run`
 
 `root@debian:~# chmod 755 hlds_linux`
+
+### General steps - starting the dedicated server
