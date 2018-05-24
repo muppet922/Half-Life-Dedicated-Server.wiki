@@ -1,1 +1,1 @@
-[Our website](https://pe-zona.ro/)
+[Check our website](https://pe-zona.ro/)
