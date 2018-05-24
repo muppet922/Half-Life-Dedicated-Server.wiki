@@ -1,4 +1,4 @@
-# Set-up a Half Life Dedicated - debian 9.
+# Set-up a Half Life Dedicated Server - debian 9.
 ![](https://i.imgur.com/V916wvK.png)
 
 **This is the first step that you need to do if you are running debian x64 on your virtual server**
