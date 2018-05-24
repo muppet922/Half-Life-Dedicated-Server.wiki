@@ -1,7 +1,7 @@
 # Set-up a Half Life Dedicated Server - debian 9.
 ![](https://i.imgur.com/V916wvK.png)
 
-**This is the first step that you need to do if you are running debian x64 on your virtual server**
+**This is the first step that you need to do if you are running debian x64 on your virtual server:**
 
 ***
 
@@ -9,7 +9,7 @@
 
 `root@debian:~# apt-get install lib32gcc1 libstdc++6 libstdc++6:i386`
 
-**This is the first step that you need to do if you are running debian x86(32bits) on your virtual server**
+**This is the first step that you need to do if you are running debian x86 on your virtual server:**
 
 ***
 
