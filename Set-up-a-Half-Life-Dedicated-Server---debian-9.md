@@ -29,3 +29,9 @@
 `root@debian:~# cd /home/server1`
 
 `root@debian:~# mkdir serverfiles`
+
+`root@debian:~# cd serverfiles`
+
+`root@debian:~# wget https://github.com/muppet922/Half-Life-Dedicated-Server/archive/master.zip`
+
+`root@debian:~# apt-get install unzip`
