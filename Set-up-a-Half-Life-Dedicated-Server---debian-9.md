@@ -24,4 +24,4 @@
 ***
 
 ## General steps - serverfiles settings, start parameters.
-
+`root@debian:~# adduser server1` (set your password)
