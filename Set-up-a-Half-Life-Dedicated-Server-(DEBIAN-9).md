@@ -46,10 +46,16 @@
 
 `root@debian:~# chmod 755 hlds_linux`
 
+`root@debian:~# chown -R server1 /home/Half-Life-Dedicated-Server-master/.*`
+
 ***
 
 ### General steps - starting the dedicated server
 800-900 FPS START-UP PARAMETER. (2,2-2,5GHZ RECOMMENDED)
+
+`root@debian:~# su server1`
+
+`root@debian:~# cd /home/Half-Life-Dedicated-Server-master`
 
 `taskset -c 1 ./hlds_run -game cstrike +ip change.this.with.your.ip +port 27015 -pingboost 2 +sys_ticrate 1000 +maxplayers 32 +map de_dust2`
 
