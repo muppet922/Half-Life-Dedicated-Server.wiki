@@ -16,3 +16,6 @@
 `root@debian:~# apt-get update & apt-get upgrade -y`
 
 `root@debian:~# apt-get install libstdc++6`
+
+***
+
