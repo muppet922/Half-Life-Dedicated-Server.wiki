@@ -35,3 +35,11 @@
 `root@debian:~# wget https://github.com/muppet922/Half-Life-Dedicated-Server/archive/master.zip`
 
 `root@debian:~# apt-get install unzip`
+
+`root@debian:~# unzip master.zip` (wait)
+
+`root@debian:~# rm -rf /home/server1/serverfiles/master.zip`
+
+`root@debian:~#cd Half-Life-Dedicated-Server-master`
+
+`root@debian:~#chmod 777 ./hlds_run & ./hlds_linux`
